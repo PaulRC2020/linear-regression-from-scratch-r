@@ -13,7 +13,7 @@ Educational implementation of simple linear regression, correlation, coefficient
 - Confidence intervals for predictions
 - Prediction intervals
 
-## Usage
+## Quick start
 
 ```r
 source("R/regression_utils.R")
@@ -24,5 +24,10 @@ datos <- data.frame(
 )
 
 resultado <- regresion_lineal_simple(datos)
+# Print all results
+print(resultado)
+# Print determination coefficient
 print(resultado$r2)
+# Show residual graphs
+graficas_residuos(datos[,1], datos[,2])
 ```
